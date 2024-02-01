@@ -1,0 +1,104 @@
+{
+  "version": "1.0",
+  "name": "3D美术师预设",
+  "description": "适用于3D建模、材质、笔刷等文件的分类规则",
+  "rules": [
+    {
+      "name": "3D_Models_3D模型",
+      "match": {
+        "extensions": [".obj", ".fbx", ".stl", ".blend", ".max", ".c4d", ".ma", ".mb", ".lwo", ".lws", ".abc", ".usd", ".usda", ".usdc", ".gltf", ".glb", ".dae", ".3ds", ".wrl", ".x3d", ".scn", ".ztl", ".goz", ".zpr", ".zproject"],
+        "keywords": ["model", "mesh", "scene", "ztool", "project"]
+      },
+      "children": [
+        {
+          "name": "Characters_角色",
+          "match": {
+            "extensions": [],
+            "keywords": ["char", "character", "人物", "角色", "npc", "hero", "monster"]
+          }
+        },
+        {
+          "name": "Environment_场景",
+          "match": {
+            "extensions": [],
+            "keywords": ["env", "environment", "场景", "terrain", "landscape", "world"]
+          }
+        },
+        {
+          "name": "Props_道具",
+          "match": {
+            "extensions": [],
+            "keywords": ["prop", "道具", "weapon", "weapon", "item", "object"]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Materials_材质",
+      "match": {
+        "extensions": [".sbsar", ".sbs", ".sml", ".sbsm", ".mtl", ".mat", ".mtrl", ".sur", ".material", ".xmsl", ".lxm"],
+        "keywords": ["material", "matcap", "mat_", "material_", "megascan"]
+      },
+      "children": [
+        {
+          "name": "PBR_Materials_PBR材质",
+          "match": {
+            "extensions": [],
+            "keywords": ["pbr", "albedo", "normal", "roughness", "metallic"]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Brushes_笔刷",
+      "match": {
+        "extensions": [".zbp", ".abr", ".xpf", ".tpl", ".brush", ".brushset", ".bpr"],
+        "keywords": ["brush", "brushes", "imm", "alp"]
+      }
+    },
+    {
+      "name": "Textures_贴图",
+      "match": {
+        "extensions": [".png", ".jpg", ".jpeg", ".tiff", ".tif", ".bmp", ".tga", ".exr", ".hdr", ".webp", ".psd", ".psb", ".sgi", ".pic", ".dds", ".rat"],
+        "keywords": []
+      },
+      "children": [
+        {
+          "name": "UDIM",
+          "match": {
+            "extensions": [],
+            "keywords": ["udim", "1001", "1002", "1003", "1004"]
+          }
+        },
+        {
+          "name": "PBR_Textures",
+          "match": {
+            "extensions": [],
+            "keywords": ["_albedo", "_diffuse", "_normal", "_roughness", "_metallic", "_ao", "_height", "_emissive"]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Plugins_插件",
+      "match": {
+        "extensions": [".mll", ".mll64", ".dll", ".py", ".mel", ".zsc", ".zsi", ".zti", ".sup", ".zpl", ".dat", ".bundle", ".mod", ".lx", ".lua", ".zip", ".rar", ".7z", ".msi", ".exe"],
+        "keywords": ["plugin", "setup", "install", "crack", "keygen", "patch"]
+      }
+    },
+    {
+      "name": "References_参考图",
+      "match": {
+        "extensions": [".pdf", ".ai", ".eps", ".svg", ".indd", ".raw", ".cr2", ".nef", ".dng"],
+        "keywords": ["ref", "reference", "refs", "moodboard", "concept", "artstation"]
+      }
+    },
+    {
+      "name": "Videos_视频教程",
+      "match": {
+        "extensions": [".mp4", ".mov", ".avi", ".mkv", ".wmv", ".flv"],
+        "keywords": ["tutorial", "course", "lesson", "教程", "学习"]
+      }
+    }
+  ]
+}

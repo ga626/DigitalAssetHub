@@ -1,0 +1,13 @@
+# DigitalAssetHub Dependencies
+# 数字资产管理平台依赖
+
+# Core (all built-in)
+# - os, sys, json, logging: built-in
+# - hashlib: built-in
+# - pathlib: built-in
+
+# GUI
+# tkinter: built-in with Python
+
+# Optional
+watchdog>=3.0.0  # For real-time monitoring
